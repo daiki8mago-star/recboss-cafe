@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Recboss GYM（レクボスジム）｜龍ケ崎のセミパーソナルジム・健康寿命をのばす習慣を</title>
-  <meta name="description" content="Recboss GYM（レクボスジム）は、茨城県龍ケ崎市馴馬町、龍ケ崎市役所から徒歩2分のジム。50〜60代の健康寿命をのばす習慣づくりをサポートするセミパーソナルジム。ダイエット・筋力アップ・体力づくりなど、国家資格をもつ救急救命士が一人ひとりの目的と体に合わせたトレーニングを指導します。週1コースはオープン割¥9,900（先着30名・通常¥22,000）。初回体験70分¥1,000（ご紹介で¥0・税込）。月〜土開催・日曜休館。お電話090-1079-6757。">
+  <meta name="description" content="Recboss GYM（レクボスジム）は、茨城県龍ケ崎市馴馬町、龍ケ崎市役所から徒歩2分のジム。50〜60代の健康寿命をのばす習慣づくりをサポートするセミパーソナルジム。ダイエット・筋力アップ・体力づくりなど、国家資格をもつ救急救命士が一人ひとりの目的と体に合わせたトレーニングを指導します。週1コースはオープン割¥9,900（先着30名・通常¥22,000）。初回体験70分¥1,000（ご紹介・体験当日のご入会で¥0・税込）。龍ケ崎の家族入会特典：ご家族で入会すると2人目以降の入会金¥5,500が¥0。月〜土開催・日曜休館。お電話090-1079-6757。">
   <meta name="theme-color" content="#2f7d4f">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
@@ -287,7 +287,8 @@ header {
 .trial-r .min { font-size: 1.15rem; }
 .trial-r .yen { font-size: 2.9rem; line-height: 1; }
 .trial-r .yen small { font-size: 1.1rem; }
-.trial-note { grid-column: 1 / -1; font-size: .85rem; font-weight: 500; line-height: 1.6; }
+.trial-note { grid-column: 1 / -1; font-size: 1rem; font-weight: 500; line-height: 1.65; }
+.trial-note b { display: inline-block; margin-top: 4px; background: rgba(255,255,255,.16); border-radius: 8px; padding: 2px 10px; font-weight: 700; }
 
 /* ══════════════════════════════
    MANIFESTO（チラシ裏面の想い）
@@ -478,7 +479,7 @@ header {
 .pval { text-align: right; }
 .pval .yen { font-family: var(--wm); font-weight: 700; font-size: 2rem; line-height: 1; color: var(--ink); }
 .pval .yen sub { font-family: "Noto Sans JP"; font-size: .9rem; font-weight: 700; vertical-align: baseline; color: var(--sub); margin-left: 2px; }
-.pval .pnote { display: block; font-size: .82rem; color: var(--sub); font-weight: 500; margin-top: 6px; line-height: 1.5; }
+.pval .pnote { display: block; font-size: .92rem; color: var(--sub); font-weight: 500; margin-top: 6px; line-height: 1.5; }
 .pval .pnote b { color: var(--green-dark); }
 .prow.star .yen { color: var(--green); font-size: 2.6rem; }
 .open-tag { display: inline-block; background: var(--accent); color: #fff; font-weight: 900; font-size: .8rem; padding: 3px 12px; border-radius: 6px; margin-bottom: 6px; letter-spacing: .05em; }
@@ -488,7 +489,8 @@ header {
 .price-sub b { font-family: var(--round); font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
 .price-sub b .ico { width: 24px; height: 24px; }
 .price-sub .yen { font-family: var(--wm); font-weight: 700; font-size: 1.35rem; }
-.price-sub small { flex-basis: 100%; font-size: .8rem; color: var(--sub); line-height: 1.5; }
+.price-sub small { flex-basis: 100%; font-size: .92rem; color: var(--sub); line-height: 1.5; }
+.price-sub small a { color: var(--green-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding: 10px 0; margin: -10px 0; }
 .price-foot { text-align: center; margin-top: 30px; }
 .tax { text-align: right; max-width: 860px; margin: 10px auto 0; font-size: .8rem; color: var(--sub); }
 
@@ -691,6 +693,8 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .steps { grid-template-columns: 1fr; }
   .prow { grid-template-columns: 1fr; gap: 6px; padding: 16px 18px; }
   .pval { text-align: left; padding-left: 48px; }
+  .pval .pnote, .price-sub small { font-size: 1rem; }
+  .price-sub > div { padding: 16px 18px; }
   .price-sub { grid-template-columns: 1fr; }
   .price-sub > div + div { border-left: none; border-top: 1px solid var(--line); }
   .price-top .pt-logo { border-right: none; padding-right: 0; }
@@ -815,8 +819,46 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .fd-floor { height: 44px; }
   .fd-floor::after { right: 26%; font-size: .66rem; }
 }
-.hero-new { margin: -4px 0 10px; font-weight: 700; font-size: .92rem; }
-.hero-new a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.nw { white-space: nowrap; }
+/* ヒーローのお知らせ（タップしやすい行リンク） */
+.hero-notes { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; max-width: 32em; }
+.hero-notes a {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 48px; padding: 8px 14px 8px 16px; border-radius: 12px;
+  font-weight: 700; font-size: 1rem; line-height: 1.45;
+  color: var(--green-dark); background: var(--green-pale); border: 1.5px solid var(--green-soft);
+  transition: border-color .2s, background .2s;
+}
+.hero-notes a::after { content: "›"; font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
+.hero-notes a:hover { border-color: currentColor; }
+.hero-notes .hn-4d { color: var(--accent); background: #fffaf6; border-color: #f2dccb; }
+/* ファミリー入会特典 */
+.family-sec { padding-top: 0; }
+.family-card { max-width: 860px; margin: 0 auto; background: #fff; border: 3px solid var(--green); border-radius: 24px; padding: 36px 40px; }
+.family-tag { display: inline-block; background: var(--green); color: #fff; font-family: var(--round); font-weight: 900; font-size: 1rem; border-radius: 999px; padding: 4px 18px; margin-bottom: 14px; }
+.family-card h2 { font-family: var(--round); font-weight: 900; font-size: clamp(1.5rem, 3.2vw, 2.1rem); line-height: 1.5; color: var(--ink); margin-bottom: 18px; }
+.family-card h2 .g { color: var(--green); }
+.family-yen { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; background: var(--green-pale); border-radius: 16px; padding: 14px 20px; margin-bottom: 20px; font-weight: 700; }
+.family-yen .nums { display: inline-flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+.family-yen b { font-family: var(--wm); font-size: 1.35rem; }
+.family-yen .to { color: var(--green); font-size: 1.2rem; }
+.family-yen .zero { font-family: var(--wm); font-weight: 700; font-size: 2rem; color: var(--green); line-height: 1; }
+.family-body p { font-weight: 500; line-height: 1.95; margin-bottom: 12px; }
+.family-list { margin: 22px 0 18px; border-top: 2px solid var(--black); }
+.family-list > div { display: grid; grid-template-columns: 9em 1fr; gap: 12px; padding: 14px 4px; border-bottom: 1px solid var(--line); }
+.family-list dt { font-family: var(--round); font-weight: 900; color: var(--green-dark); }
+.family-list dd { font-weight: 500; line-height: 1.8; }
+.family-notes { list-style: none; padding: 0; margin: 0 0 26px; }
+.family-notes li { position: relative; padding-left: 1.2em; font-size: 1rem; color: var(--sub); line-height: 1.8; margin-bottom: 4px; }
+.family-notes li::before { content: "※"; position: absolute; left: 0; }
+.family-cta { text-align: center; }
+.family-cta .btn { width: 100%; max-width: 480px; }
+@media (max-width: 560px) {
+  .family-card { padding: 26px 20px; border-radius: 20px; }
+  .family-list > div { grid-template-columns: 1fr; gap: 2px; }
+  .family-yen .lbl { flex-basis: 100%; }
+  .family-cta .btn { padding: 14px 16px; font-size: 1.05rem; }
+}
 </style>
 </head>
 <body>
@@ -908,7 +950,10 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
     <svg class="leaf l1" aria-hidden="true"><use href="#i-leaf"/></svg>
     <div class="hero-copy">
       <p class="hero-open"><b>NOW OPEN</b>2026.10.26 オープン</p>
-      <p class="hero-new"><a href="#fourd">2027年2月 4Dストレッチ導入予定</a></p>
+      <ul class="hero-notes">
+        <li><a href="#family"><span>ご家族で入会すると、<span class="nw">2人目から入会金0円</span></span></a></li>
+        <li><a href="#fourd" class="hn-4d"><span>2027年2月 <span class="nw">4Dストレッチ導入予定</span></span></a></li>
+      </ul>
       <h1 class="hero-h1wrap" id="hero-title"><span class="hero-for">龍ケ崎・馴馬｜50〜60代のセミパーソナルジム</span><span class="hero-h1">健康寿命を<br>のばす習慣を</span></h1>
       <p class="hero-sub">ダイエットも、体力づくりも。<br>メニューはお一人ずつ組みます。</p>
       <p class="hero-lead">トレーナー2人でやっている、1クラス5人までの小さなジムです。毎回はじめの10分で体調を伺ってから、その日のメニューを決めます。運動が何年ぶりでも、椅子に座ったままの運動から始められます。</p>
@@ -921,7 +966,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       <svg class="wakaba" aria-hidden="true"><use href="#i-wakaba"/></svg>
       <div class="trial-l"><small>はじめての方限定</small><b>体験トレーニング<br>受付中！</b></div>
       <div class="trial-r"><span class="min">70分</span><span class="yen">1,000<small>円</small></span></div>
-      <p class="trial-note">カウンセリング＋体験トレーニング<br>ご紹介の方は¥0（税込・お一人様1回）</p>
+      <p class="trial-note">カウンセリング＋体験トレーニング<br><span class="nw">（税込・お一人様1回）</span><br><b>ご紹介の方・<wbr><span class="nw">体験当日にご入会の方は0円</span></b></p>
     </div>
   </div>
 </section>
@@ -1269,16 +1314,43 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
     </div>
     <div class="prow">
       <div class="pname"><svg class="wakaba" aria-hidden="true" style="width:28px;height:34px"><use href="#i-wakaba"/></svg><div><small>セミパーソナル</small><b>初回体験（70分）</b></div></div>
-      <div class="pval"><span class="yen">1,000<sub>円</sub></span><span class="pnote">カウンセリング＋体験トレーニング。<b>ご紹介の方は0円</b></span></div>
+      <div class="pval"><span class="yen">1,000<sub>円</sub></span><span class="pnote">カウンセリング＋<span class="nw">体験トレーニング。</span><b>ご紹介の方、<span class="nw">体験当日にご入会の方は0円</span></b></span></div>
     </div>
     <div class="price-sub">
-      <div><b><svg class="ico" aria-hidden="true"><use href="#i-coins"/></svg>入会金</b><span class="yen">5,500円</span><small>ご紹介・キャンペーン経由なら0円</small></div>
+      <div><b><svg class="ico" aria-hidden="true"><use href="#i-coins"/></svg>入会金</b><span class="yen">5,500円</span><small>ご紹介・キャンペーン経由、<a href="#family">ご家族での入会</a>なら0円</small></div>
       <div><b><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg>休会制度</b><span class="yen">月額 1,000円</span><small>開始から3ヶ月間は0円。会員資格は維持、再開はいつでもOK</small></div>
     </div>
   </div>
   <p class="tax">※表示価格はすべて税込です。</p>
   <div class="price-foot">
     <a href="https://calendar.app.google/3XQc4kLp7om91zVH8" target="_blank" rel="noopener" class="btn btn-main">まずは体験を予約する</a>
+  </div>
+</section>
+
+<!-- ════ FAMILY ════ -->
+<section class="section family-sec" id="family" aria-labelledby="family-title">
+  <div class="family-card">
+    <p class="family-tag">ファミリー入会特典</p>
+    <h2 id="family-title">ご家族と一緒なら、<br><span class="g">2人目の入会金が0円</span></h2>
+    <p class="family-yen"><span class="lbl">2人目以降の入会金</span><span class="nums"><b>5,500円</b><span class="to" aria-label="から">→</span><span class="zero">0円</span></span></p>
+    <div class="family-body">
+      <p>お孫さんの送り迎えのついでに、ご自身の体づくりも。<br>Recboss GYMでは、ご家族で通うと2人目以降の入会金5,500円が0円になります。</p>
+      <p>おばあちゃんは健康寿命セミパーソナル、お孫さんはアスリートコース。龍ケ崎・馴馬のご近所はもちろん、牛久・取手からも、世代をこえてご家族で一緒に続けられるジムです。</p>
+    </div>
+    <dl class="family-list">
+      <div><dt>対象コース</dt><dd>健康寿命セミパーソナル・アスリートコース（どちらの組み合わせでもOK）</dd></div>
+      <div><dt>対象のご家族</dt><dd>祖父母・ご夫婦・親子・お孫さん・兄弟姉妹（同居していなくてもOK）</dd></div>
+      <div><dt>条件</dt><dd>ご家族の1人がすでに会員であるか、同時に入会すること</dd></div>
+    </dl>
+    <ul class="family-notes">
+      <li>オープン割（週1コース・アスリートコース）で入会する方も対象です。</li>
+      <li>アスリートコースの兄弟割（月会費から入会したお一人につき月2,000円引き）とは別の特典で、併用できます。</li>
+      <li>月会費の割引ではありません（入会金のみが対象です）。</li>
+      <li>未成年の方がアスリートコースに入会するときは、保護者の同意書が必要です。</li>
+    </ul>
+    <div class="family-cta">
+      <a href="https://calendar.app.google/3XQc4kLp7om91zVH8" target="_blank" rel="noopener" class="btn btn-main">初回体験（1,000円）を予約する</a>
+    </div>
   </div>
 </section>
 
@@ -1414,7 +1486,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       </details>
       <details>
         <summary><span class="q-mark">Q</span>体験のあと、その場で入会を決めないといけませんか？<span class="q-plus" aria-hidden="true">＋</span></summary>
-        <p class="faq-a">いいえ、その場で決めていただく必要はありません。体験のあとにコースと料金をご説明しますので、持ち帰って、ご家族と相談してから決めてください。</p>
+        <p class="faq-a">いいえ、その場で決めていただく必要はありません。体験のあとにコースと料金をご説明しますので、持ち帰って、ご家族と相談してから決めてください。なお、体験の当日にご入会いただいた場合は、体験料1,000円が0円になります。</p>
       </details>
       <details>
         <summary><span class="q-mark">Q</span>ダイエットや筋力アップが目的でも通えますか？<span class="q-plus" aria-hidden="true">＋</span></summary>
@@ -1456,7 +1528,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 <section class="cta">
   <img class="cta-mark" src="img/mark-light.webp" alt="" width="380" height="263">
   <h2>まずは70分、<br>体を動かしに来てください。</h2>
-  <p>初回体験70分 ¥1,000（ご紹介で¥0・税込）。動きやすい服装と室内シューズでお越しください。</p>
+  <p>初回体験70分 ¥1,000（ご紹介・体験当日のご入会で¥0・税込）。動きやすい服装と室内シューズでお越しください。</p>
   <a href="https://calendar.app.google/3XQc4kLp7om91zVH8" target="_blank" rel="noopener" class="btn btn-white">体験を予約する</a>
   <div class="cta-tel">
     <small>お電話でのご予約・お問い合わせ</small>
