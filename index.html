@@ -486,6 +486,7 @@ header {
 .price-sub { display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid var(--black); }
 .price-sub > div { padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .price-sub > div + div { border-left: 1px solid var(--line); }
+.price-sub > div.ref { grid-column: 1 / -1; border-left: none; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
 .price-sub b { font-family: var(--round); font-weight: 900; display: inline-flex; align-items: center; gap: 6px; }
 .price-sub b .ico { width: 24px; height: 24px; }
 .price-sub .yen { font-family: var(--wm); font-weight: 700; font-size: 1.35rem; }
@@ -1317,8 +1318,9 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       <div class="pval"><span class="yen">1,000<sub>円</sub></span><span class="pnote">カウンセリング＋<span class="nw">体験トレーニング。</span><b>ご紹介の方、<span class="nw">体験当日にご入会の方は0円</span></b></span></div>
     </div>
     <div class="price-sub">
-      <div><b><svg class="ico" aria-hidden="true"><use href="#i-coins"/></svg>入会金</b><span class="yen">5,500円</span><small>ご紹介・キャンペーン経由、<a href="#family">ご家族での入会</a>なら0円</small></div>
+      <div><b><svg class="ico" aria-hidden="true"><use href="#i-coins"/></svg>入会金</b><span class="yen">5,500円</span><small><a href="#family">ご家族での入会</a>なら0円</small></div>
       <div><b><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg>休会制度</b><span class="yen">月額 1,000円</span><small>開始から3ヶ月間は0円。会員資格は維持、再開はいつでもOK</small></div>
+      <div class="ref" id="referral"><b><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>ご紹介制度</b><small>会員さまのご紹介で来られた方は、初回体験が無料です（通常1,000円）。<br>ご紹介いただいた方が入会されたら、ご紹介くださった会員さまの翌月の月会費から5,500円を割引いたします。<br>※2026年12月1日以降のご紹介が対象です。</small></div>
     </div>
   </div>
   <p class="tax">※表示価格はすべて税込です。</p>
@@ -1487,6 +1489,10 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       <details>
         <summary><span class="q-mark">Q</span>体験のあと、その場で入会を決めないといけませんか？<span class="q-plus" aria-hidden="true">＋</span></summary>
         <p class="faq-a">いいえ、その場で決めていただく必要はありません。体験のあとにコースと料金をご説明しますので、持ち帰って、ご家族と相談してから決めてください。なお、体験の当日にご入会いただいた場合は、体験料1,000円が0円になります。</p>
+      </details>
+      <details>
+        <summary><span class="q-mark">Q</span>友人を紹介すると何か特典はありますか？<span class="q-plus" aria-hidden="true">＋</span></summary>
+        <p class="faq-a">ご紹介いただいた方が入会されると、紹介した会員さまの翌月の月会費から5,500円を割引いたします。ご紹介で来られた方の初回体験は無料です。</p>
       </details>
       <details>
         <summary><span class="q-mark">Q</span>ダイエットや筋力アップが目的でも通えますか？<span class="q-plus" aria-hidden="true">＋</span></summary>
