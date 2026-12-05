@@ -520,13 +520,16 @@ header {
 .ath-banner-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #0d0f0e 0%, rgba(13,15,14,0) 45%); }
 /* ゴルフ（アスリートのバナーを4Dの色で） */
 .fd-for li a { color: #0d6e70; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.golf-banner { background: #232828; }
-.golf-banner .en, .golf-banner h2 .g { color: #42c6c2; }
-.golf-banner .ath-banner-tags li { border-color: rgba(66,198,194,.55); color: #42c6c2; }
-.golf-banner .ath-banner-go { background: #42c6c2; color: #0f1a1a; }
-.golf-banner .ath-banner-photo { background: radial-gradient(ellipse at 70% 40%, rgba(66,198,194,.3), transparent 65%), repeating-linear-gradient(-12deg, transparent 0 30px, rgba(255,255,255,.04) 30px 31px); }
-.golf-banner .ath-banner-photo span { -webkit-text-stroke-color: rgba(66,198,194,.6); }
-.golf-banner .ath-banner-photo::before { background: linear-gradient(90deg, #232828 0%, rgba(35,40,40,0) 45%); }
+.golf-banner { background: #0f1d18; }
+.golf-banner .en { color: #c9a45c; font-family: "Montserrat", sans-serif; }
+.golf-banner h2 { font-family: "Zen Old Mincho", "Noto Serif JP", serif; font-weight: 700; letter-spacing: .06em; }
+.golf-banner h2 .g { color: #c9a45c; }
+.golf-banner p { color: rgba(236,230,218,.82); }
+.golf-banner .ath-banner-tags li { border-color: rgba(201,164,92,.55); color: #c9a45c; border-radius: 0; }
+.golf-banner .ath-banner-go { background: #c9a45c; color: #0f1d18; border-radius: 2px; }
+.golf-banner .ath-banner-photo { background: radial-gradient(ellipse at 70% 40%, rgba(201,164,92,.22), transparent 65%), repeating-linear-gradient(-12deg, transparent 0 30px, rgba(255,255,255,.035) 30px 31px); }
+.golf-banner .ath-banner-photo span { -webkit-text-stroke-color: rgba(201,164,92,.55); }
+.golf-banner .ath-banner-photo::before { background: linear-gradient(90deg, #0f1d18 0%, rgba(15,29,24,0) 45%); }
 .sch-ath-link { display: inline-block; margin-top: 4px; font-size: .82rem; font-weight: 700; color: #1d4f7c; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ══════════════════════════════
@@ -679,7 +682,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .ath-banner-photo::before { background: linear-gradient(0deg, #0d0f0e 0%, rgba(13,15,14,0) 60%); }
   .ath-banner-text { padding: 26px 22px 30px; }
   .ath-banner-go { width: 100%; justify-content: center; }
-  .golf-banner .ath-banner-photo::before { background: linear-gradient(0deg, #232828 0%, rgba(35,40,40,0) 60%); }
+  .golf-banner .ath-banner-photo::before { background: linear-gradient(0deg, #0f1d18 0%, rgba(15,29,24,0) 60%); }
   .line-box { grid-template-columns: 1fr; padding: 30px 22px; }
   .qr { display: none; }   /* スマホでは自分の画面を読み取れないためボタンのみ */
   .map-box { height: 320px; }
@@ -843,7 +846,9 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .hero-notes a::after { content: "›"; font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
 .hero-notes a:hover { border-color: currentColor; }
 .hero-notes .hn-4d { color: var(--accent); background: #fffaf6; border-color: #f2dccb; }
-.hero-notes .hn-golf { color: #0d6e70; background: #f1fafa; border-color: #bfe5e4; }
+.hero-notes .hn-golf { color: #f6f2ea; background: #0f1d18; border-color: #0f1d18; }
+.hero-notes .hn-golf::after { color: #c9a45c; }
+.hero-notes .hn-golf:hover { border-color: #c9a45c; }
 /* ファミリー入会特典 */
 .family-sec { padding-top: 0; }
 .family-card { max-width: 860px; margin: 0 auto; background: #fff; border: 3px solid var(--green); border-radius: 24px; padding: 36px 40px; }
