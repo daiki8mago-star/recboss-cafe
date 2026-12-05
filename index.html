@@ -518,6 +518,15 @@ header {
 .ath-banner-photo { overflow: hidden; background: radial-gradient(ellipse at 70% 40%, rgba(91,227,143,.28), transparent 65%), repeating-linear-gradient(-12deg, transparent 0 30px, rgba(255,255,255,.04) 30px 31px); }
 .ath-banner-photo span { position: absolute; right: -6%; top: 50%; transform: translateY(-50%) rotate(-12deg); text-align: right; font-family: var(--wm); font-weight: 700; font-style: italic; font-size: clamp(3rem, 6vw, 4.6rem); line-height: .95; color: transparent; -webkit-text-stroke: 1.5px rgba(91,227,143,.6); white-space: nowrap; }
 .ath-banner-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #0d0f0e 0%, rgba(13,15,14,0) 45%); }
+/* ゴルフ（アスリートのバナーを4Dの色で） */
+.fd-for li a { color: #0d6e70; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.golf-banner { background: #232828; }
+.golf-banner .en, .golf-banner h2 .g { color: #42c6c2; }
+.golf-banner .ath-banner-tags li { border-color: rgba(66,198,194,.55); color: #42c6c2; }
+.golf-banner .ath-banner-go { background: #42c6c2; color: #0f1a1a; }
+.golf-banner .ath-banner-photo { background: radial-gradient(ellipse at 70% 40%, rgba(66,198,194,.3), transparent 65%), repeating-linear-gradient(-12deg, transparent 0 30px, rgba(255,255,255,.04) 30px 31px); }
+.golf-banner .ath-banner-photo span { -webkit-text-stroke-color: rgba(66,198,194,.6); }
+.golf-banner .ath-banner-photo::before { background: linear-gradient(90deg, #232828 0%, rgba(35,40,40,0) 45%); }
 .sch-ath-link { display: inline-block; margin-top: 4px; font-size: .82rem; font-weight: 700; color: #1d4f7c; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ══════════════════════════════
@@ -670,6 +679,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .ath-banner-photo::before { background: linear-gradient(0deg, #0d0f0e 0%, rgba(13,15,14,0) 60%); }
   .ath-banner-text { padding: 26px 22px 30px; }
   .ath-banner-go { width: 100%; justify-content: center; }
+  .golf-banner .ath-banner-photo::before { background: linear-gradient(0deg, #232828 0%, rgba(35,40,40,0) 60%); }
   .line-box { grid-template-columns: 1fr; padding: 30px 22px; }
   .qr { display: none; }   /* スマホでは自分の画面を読み取れないためボタンのみ */
   .map-box { height: 320px; }
@@ -833,6 +843,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .hero-notes a::after { content: "›"; font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
 .hero-notes a:hover { border-color: currentColor; }
 .hero-notes .hn-4d { color: var(--accent); background: #fffaf6; border-color: #f2dccb; }
+.hero-notes .hn-golf { color: #0d6e70; background: #f1fafa; border-color: #bfe5e4; }
 /* ファミリー入会特典 */
 .family-sec { padding-top: 0; }
 .family-card { max-width: 860px; margin: 0 auto; background: #fff; border: 3px solid var(--green); border-radius: 24px; padding: 36px 40px; }
@@ -923,6 +934,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   <a href="#semipro">セミパーソナルとは</a>
   <a href="diet.html">50代・60代からのダイエット</a>
   <a href="4d-stretch.html">4D-Stretch（2027年2月導入予定）</a>
+  <a href="golf.html">ゴルフのための体づくり</a>
   <a href="#class">クラスの流れ</a>
   <a href="#schedule">スケジュール</a>
   <a href="#plans">料金プラン</a>
@@ -954,6 +966,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       <ul class="hero-notes">
         <li><a href="#family"><span>ご家族で入会すると、<span class="nw">2人目から入会金0円</span></span></a></li>
         <li><a href="#fourd" class="hn-4d"><span>2027年2月 <span class="nw">4Dストレッチ導入予定</span></span></a></li>
+        <li><a href="golf.html" class="hn-golf"><span>ゴルフをされる方へ｜<span class="nw">スイングのための体づくり</span></span></a></li>
       </ul>
       <h1 class="hero-h1wrap" id="hero-title"><span class="hero-for">龍ケ崎・馴馬｜50〜60代のセミパーソナルジム</span><span class="hero-h1">健康寿命を<br>のばす習慣を</span></h1>
       <p class="hero-sub">ダイエットも、体力づくりも。<br>メニューはお一人ずつ組みます。</p>
@@ -1252,7 +1265,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
         </article>
       </div>
       <ul class="fd-for">
-        <li><b>ゴルフを長く楽しみたい方に</b>股関節と肩甲骨まわりを動かし、スイングでひねりやすい体を目指します</li>
+        <li><b>ゴルフを長く楽しみたい方に</b>股関節と肩甲骨まわりを動かし、スイングでひねりやすい体を目指します（<a href="golf.html">ゴルファーの方へ</a>）</li>
         <li><b>肩や腰まわりが固まりがちな方に</b>力を抜いて、マシンの動きに合わせて動かします</li>
         <li><b>これからも動ける体でいたい方に</b>いつものトレーニングに、動きやすさの習慣を加えます</li>
       </ul>
@@ -1265,6 +1278,24 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       </div>
       <p class="fd-note">※導入時期は予定であり、変更になる場合があります。※金額は税込です。※感じ方や変化には個人差があります。痛みのある方、通院中の方は事前にご相談ください。<br>※マシンの写真・映像・ロゴは4D-Stretch株式会社の提供です。メニュー数はメーカー公表の目安です。製品の詳細は<a href="https://4d-stretch.com/" target="_blank" rel="noopener">4D-Stretch公式サイト</a>をご覧ください。<br>Recbossでの導入については<a href="4d-stretch.html">4D-Stretchの紹介ページ</a>にもまとめています。</p>
     </div>
+  </div>
+</section>
+
+<!-- ════ GOLF ════ -->
+<section class="section" id="golf">
+  <div class="wrap">
+    <a href="golf.html" class="ath-banner golf-banner">
+      <div class="ath-banner-text">
+        <span class="en">FOR GOLFERS</span>
+        <h2>ゴルフをされる方は<br><span class="g">こちらをクリック</span></h2>
+        <p>4D-Stretchで股関節と肩甲骨まわりを動かし、スイングで回りやすい体をつくるメニューです。プランと料金を専用ページでご紹介しています。</p>
+        <ul class="ath-banner-tags"><li>2027年2月スタート予定</li><li>ゴルフコース 月22,000円</li><li>4Dゴルフ30分 1回3,300円</li><li>先着10名 入会金0円</li></ul>
+        <span class="ath-banner-go">ゴルフのページを見る<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="ath-banner-photo">
+        <span aria-hidden="true">FOR<br>GOLFERS</span>
+      </div>
+    </a>
   </div>
 </section>
 
@@ -1563,6 +1594,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
         <li><a href="semi-personal.html">セミパーソナルとは</a></li>
         <li><a href="diet.html">50代・60代からのダイエット</a></li>
         <li><a href="4d-stretch.html">4D-Stretch</a></li>
+        <li><a href="golf.html">ゴルフのための体づくり</a></li>
       </ul>
     </div>
     <div class="foot-col">
