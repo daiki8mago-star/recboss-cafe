@@ -89,9 +89,9 @@
   --sub:        #5b605c;
   --line:       #e2ebe2;
   --accent:     #bc530e;   /* チラシの橙。白地で 4.79:1（ブランドガイド準拠） */
-  --c-pink:     #d0607a;   /* クラスの流れ：カウンセリング */
-  --c-blue:     #2f7cc0;   /* クラスの流れ：運動 */
-  --c-green:    #3f8a4f;   /* クラスの流れ：振り返り */
+  --c-pink:     #bd4a66;   /* クラスの流れ：カウンセリング */
+  --c-blue:     #2b72b2;   /* クラスの流れ：運動 */
+  --c-green:    #3a8049;   /* クラスの流れ：振り返り */
   --line-green: #06c755;   /* LINEブランド色（アイコン用） */
   --wm: "Montserrat", "Noto Sans JP", sans-serif;
   --round: "Zen Maru Gothic", "Noto Sans JP", sans-serif;
@@ -179,8 +179,8 @@ a { color: inherit; text-decoration: none; }
 .btn-ghost { background: #fff; color: var(--green-dark); border: 2px solid var(--green); }
 .btn-ghost:hover { background: var(--green); color: #fff; }
 .line-badge {
-  display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
-  background: var(--line-green); color: #fff; font-family: var(--wm); font-weight: 700; font-size: .5rem; letter-spacing: .02em;
+  display: inline-grid; place-items: center; min-width: 30px; height: 30px; padding: 0 4px; border-radius: 8px;
+  background: var(--line-green); color: #fff; font-family: var(--wm); font-weight: 800; font-size: .66rem; letter-spacing: 0;
 }
 
 /* 葉っぱの飾り（チラシの若葉） */
@@ -482,7 +482,7 @@ header {
 .pval .pnote { display: block; font-size: .92rem; color: var(--sub); font-weight: 500; margin-top: 6px; line-height: 1.5; }
 .pval .pnote b { color: var(--green-dark); }
 .prow.star .yen { color: var(--green); font-size: 2.6rem; }
-.open-tag { display: inline-block; background: var(--accent); color: #fff; font-weight: 900; font-size: .8rem; padding: 3px 12px; border-radius: 6px; margin-bottom: 6px; letter-spacing: .05em; }
+.open-tag { display: inline-block; background: var(--accent); color: #fff; font-weight: 900; font-size: .9rem; padding: 3px 12px; border-radius: 6px; margin-bottom: 6px; letter-spacing: .05em; }
 .price-sub { display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid var(--black); }
 .price-sub > div { padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .price-sub > div + div { border-left: 1px solid var(--line); }
@@ -493,7 +493,7 @@ header {
 .price-sub small { flex-basis: 100%; font-size: .92rem; color: var(--sub); line-height: 1.5; }
 .price-sub small a { color: var(--green-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding: 10px 0; margin: -10px 0; }
 .price-foot { text-align: center; margin-top: 30px; }
-.tax { text-align: right; max-width: 860px; margin: 10px auto 0; font-size: .8rem; color: var(--sub); }
+.tax { text-align: right; max-width: 860px; margin: 10px auto 0; font-size: .9rem; color: var(--sub); }
 
 /* ══════════════════════════════
    ATHLETE
@@ -728,7 +728,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
    4D-Stretch（画像・ロゴ・映像は4D-Stretch株式会社の許諾を得て使用）
 ═══════════════════════════════ */
 .fd {
-  --fd-teal: #009ca0; --fd-teal-l: #42c6c2; --fd-teal-d: #016868;
+  --fd-teal: #009ca0; --fd-teal-l: #42c6c2; --fd-teal-d: #016868; --fd-teal-ink: #007a7d;  /* 文字・小ラベル用（白地で4.5:1以上） */
   --fd-char: #232828; --fd-char2: #3e4242;
   --fd-bg: #f3f7f7; --fd-card: #fff; --fd-tx: #232828; --fd-sub: #4f5757; --fd-line: #dfe7e7;
   --fd-font: "Montserrat", "Noto Sans JP", sans-serif;
@@ -736,7 +736,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 }
 .fd--dark { --fd-bg: #0d0f0e; --fd-card: #161b1a; --fd-tx: #f3f6f4; --fd-sub: #b3bdbb; --fd-line: rgba(255,255,255,.12); }
 .fd-wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-.fd-en { display: inline-flex; align-items: center; gap: 10px; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .14em; font-size: .82rem; color: var(--fd-teal); text-transform: uppercase; }
+.fd-en { display: inline-flex; align-items: center; gap: 10px; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .14em; font-size: .82rem; color: var(--fd-teal-ink); text-transform: uppercase; }
 .fd--dark .fd-en, .fd-hero .fd-en { color: var(--fd-teal-l); }
 .fd-en::before { content: ""; width: 30px; height: 3px; background: currentColor; transform: skewX(-24deg); }
 
@@ -751,7 +751,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .fd-hero-in { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: end; }
 .fd-hero-txt { padding-bottom: 88px; }
 .fd-badge { display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(66,198,194,.6); border-radius: 999px; padding: 5px 16px 5px 5px; font-weight: 700; font-size: .9rem; margin-bottom: 26px; }
-.fd-badge span { background: var(--fd-teal); color: #fff; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .08em; font-size: .74rem; padding: 4px 12px; border-radius: 999px; }
+.fd-badge span { background: var(--fd-teal-ink); color: #fff; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .08em; font-size: .74rem; padding: 4px 12px; border-radius: 999px; }
 .fd-logo { display: block; width: min(330px, 78%); height: auto; margin-bottom: 26px; }
 .fd-hero h2 { font-family: "Noto Sans JP", sans-serif; font-weight: 900; font-size: clamp(1.9rem, 4.2vw, 3.1rem); line-height: 1.35; letter-spacing: .02em; margin-bottom: 18px; }
 .fd-hero h2 em { font-style: normal; color: var(--fd-teal-l); }
@@ -774,7 +774,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .fd-points { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 96px; }
 .fd-points li { background: var(--fd-card); border: 1px solid var(--fd-line); border-radius: 6px; padding: 28px 26px 26px; position: relative; overflow: hidden; }
 .fd-points li::after { content: ""; position: absolute; left: 0; top: 0; width: 64px; height: 4px; background: var(--fd-teal); }
-.fd-points b { font-family: var(--fd-font); font-weight: 800; font-style: italic; font-size: 2.2rem; line-height: 1; color: var(--fd-teal); }
+.fd-points b { font-family: var(--fd-font); font-weight: 800; font-style: italic; font-size: 2.2rem; line-height: 1; color: var(--fd-teal-ink); }
 .fd--dark .fd-points b { color: var(--fd-teal-l); }
 .fd-points h4 { font-weight: 900; font-size: 1.12rem; margin: 12px 0 8px; }
 .fd-points p { color: var(--fd-sub); font-size: .94rem; line-height: 1.85; font-weight: 500; }
@@ -784,16 +784,16 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .fd-card-img { position: relative; height: 300px; background: linear-gradient(160deg, #fff 0%, #e9f1f1 100%); display: flex; align-items: center; justify-content: center; padding: 26px; }
 .fd--dark .fd-card-img { background: linear-gradient(160deg, #26302f 0%, #141a19 100%); }
 .fd-card-img img { max-width: 100%; max-height: 100%; width: auto; height: auto; filter: drop-shadow(0 14px 16px rgba(0,0,0,.22)); }
-.fd-card-img span { position: absolute; left: 0; top: 18px; background: var(--fd-teal); color: #fff; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .12em; font-size: .72rem; padding: 5px 14px 5px 18px; }
+.fd-card-img span { position: absolute; left: 0; top: 18px; background: var(--fd-teal-ink); color: #fff; font-family: var(--fd-font); font-weight: 800; font-style: italic; letter-spacing: .12em; font-size: .72rem; padding: 5px 14px 5px 18px; }
 .fd-card-body { padding: 26px 28px 28px; display: flex; flex-direction: column; flex: 1; }
-.fd-model { font-family: var(--fd-font); font-weight: 800; font-style: italic; font-size: clamp(1.4rem, 2.6vw, 1.8rem); line-height: 1.1; color: var(--fd-teal); letter-spacing: .01em; }
+.fd-model { font-family: var(--fd-font); font-weight: 800; font-style: italic; font-size: clamp(1.4rem, 2.6vw, 1.8rem); line-height: 1.1; color: var(--fd-teal-ink); letter-spacing: .01em; }
 .fd--dark .fd-model { color: var(--fd-teal-l); }
 .fd-card h4 { font-weight: 900; font-size: 1.15rem; margin: 6px 0 2px; }
 .fd-card h4 small { display: block; font-size: .85rem; font-weight: 700; color: var(--fd-sub); margin-top: 2px; }
 .fd-card-body > p:not(.fd-model) { color: var(--fd-sub); font-weight: 500; font-size: .95rem; line-height: 1.9; margin: 12px 0 16px; }
 .fd-spec { border-top: 1px solid var(--fd-line); margin-bottom: 20px; }
 .fd-spec div { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; border-bottom: 1px solid var(--fd-line); padding: 10px 0; font-size: .9rem; }
-.fd-spec dt { font-weight: 700; color: var(--fd-teal); }
+.fd-spec dt { font-weight: 700; color: var(--fd-teal-ink); }
 .fd--dark .fd-spec dt { color: var(--fd-teal-l); }
 .fd-spec dd { font-weight: 500; }
 .fd-video { margin-top: auto; }
@@ -813,7 +813,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
 .fd-offer h3 { font-weight: 900; font-size: clamp(1.3rem, 2.6vw, 1.7rem); line-height: 1.5; margin-bottom: 8px; }
 .fd-offer h3 em { font-style: normal; color: var(--fd-teal-l); }
 .fd-offer p { font-weight: 500; line-height: 1.9; color: rgba(255,255,255,.86); }
-.fd-note { margin-top: 18px; color: var(--fd-sub); font-size: .8rem; line-height: 1.8; }
+.fd-note { margin-top: 18px; color: var(--fd-sub); font-size: .9rem; line-height: 1.8; }
 .fd-note a { color: inherit; text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
@@ -968,13 +968,13 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
     <svg class="leaf l1" aria-hidden="true"><use href="#i-leaf"/></svg>
     <div class="hero-copy">
       <p class="hero-open"><b>NOW OPEN</b>2026.10.26 オープン</p>
+      <h1 class="hero-h1wrap" id="hero-title"><span class="hero-for">龍ケ崎・馴馬｜50〜60代のセミパーソナルジム</span><span class="hero-h1">健康寿命を<br>のばす習慣を</span></h1>
+      <p class="hero-sub">ダイエットも、体力づくりも。<br>メニューはお一人ずつ組みます。</p>
       <ul class="hero-notes">
         <li><a href="#family"><span>ご家族で入会すると、<span class="nw">2人目から入会金0円</span></span></a></li>
         <li><a href="#fourd" class="hn-4d"><span>2027年2月 <span class="nw">4Dストレッチ導入予定</span></span></a></li>
         <li><a href="golf.html" class="hn-golf"><span>ゴルフをされる方へ｜<span class="nw">スイングのための体づくり</span></span></a></li>
       </ul>
-      <h1 class="hero-h1wrap" id="hero-title"><span class="hero-for">龍ケ崎・馴馬｜50〜60代のセミパーソナルジム</span><span class="hero-h1">健康寿命を<br>のばす習慣を</span></h1>
-      <p class="hero-sub">ダイエットも、体力づくりも。<br>メニューはお一人ずつ組みます。</p>
       <p class="hero-lead">トレーナー2人でやっている、1クラス5人までの小さなジムです。毎回はじめの10分で体調を伺ってから、その日のメニューを決めます。運動が何年ぶりでも、椅子に座ったままの運動から始められます。</p>
       <div class="hero-btns">
         <a href="https://calendar.app.google/3XQc4kLp7om91zVH8" target="_blank" rel="noopener" class="btn btn-main">体験を予約する</a>

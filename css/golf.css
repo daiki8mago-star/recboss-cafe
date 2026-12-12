@@ -53,7 +53,7 @@ a { color: inherit; text-decoration: none; }
 .btn-ghost:hover { border-color: var(--g-gold); color: var(--g-gold); }
 .btn-dark { background: var(--g-ink); color: #fff; }
 .btn-dark:hover { background: var(--g-ink-2); }
-.line-badge { display: inline-grid; place-items: center; background: var(--line-green); color: #fff; font-size: .62rem; font-weight: 700; letter-spacing: 0; border-radius: 4px; padding: 2px 5px; }
+.line-badge { display: inline-grid; place-items: center; background: var(--line-green); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: 0; border-radius: 4px; padding: 2px 5px; }
 .btn .arr { transition: transform .2s; }
 .btn:hover .arr { transform: translateX(3px); }
 
@@ -170,7 +170,7 @@ a { color: inherit; text-decoration: none; }
 .ptable td small { font-family: var(--sans); font-size: .85rem; font-weight: 400; margin-left: 2px; }
 .ptable tr.hl th { color: var(--g-gold); }
 .ptable tr.hl td { color: var(--g-gold); }
-.ptable .tag { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; background: var(--g-gold); color: var(--g-ink); padding: 1px 10px; margin-bottom: 6px; }
+.ptable .tag { display: inline-block; font-size: .85rem; font-weight: 700; letter-spacing: .08em; background: var(--g-gold); color: var(--g-ink); padding: 1px 10px; margin-bottom: 6px; }
 
 /* ── FAQ ── */
 .faq { border-top: 1px solid var(--g-line); margin-top: 40px; }
