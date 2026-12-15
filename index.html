@@ -846,23 +846,27 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .fd-floor::after { right: 26%; font-size: .66rem; }
 }
 .nw { white-space: nowrap; }
-/* ヒーローのお知らせ（タップしやすい行リンク） */
-.hero-notes { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; max-width: 32em; }
+/* ヒーローのお知らせ（色は増やさず、細い線で区切った一覧にする） */
+.hero-notes { list-style: none; padding: 0; margin: 0 0 20px; max-width: 32em; border-top: 1px solid var(--line); }
+.hero-notes li { border-bottom: 1px solid var(--line); }
 .hero-notes a {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  min-height: 48px; padding: 8px 14px 8px 16px; border-radius: 12px;
-  font-weight: 700; font-size: 1rem; line-height: 1.45;
-  color: var(--green-dark); background: var(--green-pale); border: 1.5px solid var(--green-soft);
-  transition: border-color .2s, background .2s;
+  display: flex; align-items: center; gap: 14px;
+  min-height: 52px; padding: 10px 4px;
+  font-weight: 600; font-size: .98rem; line-height: 1.5; color: var(--ink);
+  transition: color .2s;
 }
-.hero-notes a::after { content: "›"; font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
-.hero-notes a:hover { border-color: currentColor; }
-.hero-notes .hn-4d { color: var(--accent); background: #fffaf6; border-color: #f2dccb; }
-.hero-notes .hn-diet { font-weight: 700; color: #fff; background: var(--green); border-color: var(--green); }
-.hero-notes .hn-diet:hover { background: var(--green-dark); border-color: var(--green-dark); }
-.hero-notes .hn-golf { color: #f6f2ea; background: #0f1d18; border-color: #0f1d18; }
-.hero-notes .hn-golf::after { color: #c9a45c; }
-.hero-notes .hn-golf:hover { border-color: #c9a45c; }
+.hero-notes a::after { content: "›"; margin-left: auto; font-size: 1.4rem; line-height: 1; color: var(--green); flex-shrink: 0; transition: transform .2s; }
+.hero-notes a:hover { color: var(--green-dark); }
+.hero-notes a:hover::after { transform: translateX(3px); }
+.hn-tag {
+  flex: 0 0 6.4em; font-size: .74rem; font-weight: 700; letter-spacing: .06em;
+  color: var(--green-dark); white-space: nowrap;
+}
+.hn-txt { flex: 1 1 auto; }
+@media (max-width: 480px) {
+  .hero-notes a { gap: 10px; font-size: .94rem; }
+  .hn-tag { flex-basis: 5.6em; font-size: .7rem; }
+}
 /* ファミリー入会特典 */
 .family-sec { padding-top: 0; }
 .family-card { max-width: 860px; margin: 0 auto; background: #fff; border: 3px solid var(--green); border-radius: 24px; padding: 36px 40px; }
@@ -1047,10 +1051,10 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
       <!-- 点数と件数は手で更新する（Googleビジネスプロフィールで確認） -->
       <a class="hero-rating" href="#voice">Googleのクチコミ <b><span aria-hidden="true">★</span>4.9</b><small>（7件・2026年12月時点）</small></a>
       <ul class="hero-notes">
-        <li><a href="diet.html" class="hn-diet"><span>ダイエットしたい方へ｜<span class="nw">食事を減らしても落ちにくくなった方に</span></span></a></li>
-        <li><a href="#family"><span>ご家族で入会すると、<span class="nw">2人目から入会金0円</span></span></a></li>
-        <li><a href="#fourd" class="hn-4d"><span>2027年2月 <span class="nw">4Dストレッチ導入予定</span></span></a></li>
-        <li><a href="golf.html" class="hn-golf"><span>ゴルフをされる方へ｜<span class="nw">スイングのための体づくり</span></span></a></li>
+        <li><a href="diet.html"><span class="hn-tag">ダイエット</span><span class="hn-txt">食事を減らしても、<span class="nw">落ちにくくなった方へ</span></span></a></li>
+        <li><a href="#family"><span class="hn-tag">入会特典</span><span class="hn-txt">ご家族で入会すると、<span class="nw">2人目から入会金0円</span></span></a></li>
+        <li><a href="#fourd"><span class="hn-tag">2027年2月</span><span class="hn-txt">4Dストレッチ<span class="nw">導入予定</span></span></a></li>
+        <li><a href="golf.html"><span class="hn-tag">ゴルフ</span><span class="hn-txt">スイングのための<span class="nw">体づくり</span></span></a></li>
       </ul>
       <p class="hero-lead">トレーナー2人でやっている、1クラス5人までの小さなジムです。毎回はじめの10分で体調を伺ってから、その日のメニューを決めます。運動が何年ぶりでも、椅子に座ったままの運動から始められます。</p>
       <div class="hero-btns">
