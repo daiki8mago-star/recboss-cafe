@@ -571,6 +571,16 @@ header {
 .gbp-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; min-height: 44px; color: var(--green-dark); font-weight: 700; font-size: .95rem; border-bottom: 1px solid var(--green-soft); }
 .gbp-link .ico { width: 18px; height: 18px; }
 .map-box { border-radius: 20px; overflow: hidden; height: 420px; background: var(--green-pale); }
+.park { margin-top: 48px; border: 2px solid var(--green-soft); border-radius: 20px; padding: 32px; background: #fff; }
+.park-title { font-family: var(--round); font-weight: 900; font-size: 1.3rem; color: var(--green-dark); margin: 0 0 6px; }
+.park-lead { margin: 0 0 22px; font-weight: 500; }
+.park-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.park-map { width: 100%; height: auto; display: block; border-radius: 14px; background: var(--green-pale); }
+.park-steps { list-style: none; margin: 0; padding: 0; counter-reset: pstep; }
+.park-steps li { position: relative; padding: 0 0 18px 50px; font-weight: 500; line-height: 1.8; }
+.park-steps li::before { counter-increment: pstep; content: counter(pstep); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: #fff; font-family: var(--wm); font-weight: 700; display: grid; place-items: center; }
+.park-steps b { color: var(--accent); }
+.park-note { margin: 6px 0 0; font-size: .9rem; color: #555; }
 
 /* ══════════════════════════════
    VOICE / FAQ
@@ -698,6 +708,8 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
   .line-box { grid-template-columns: 1fr; padding: 30px 22px; }
   .qr { display: none; }   /* スマホでは自分の画面を読み取れないためボタンのみ */
   .map-box { height: 320px; }
+  .park { padding: 22px 16px; margin-top: 36px; }
+  .park-grid { grid-template-columns: 1fr; gap: 22px; }
 
   .float-cta {
     display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
@@ -1564,7 +1576,7 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
         <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></div><div><div class="acc-k">所在地</div><div class="acc-v">〒301-0004 茨城県龍ケ崎市馴馬町2867-2<br>マイホームビル2階</div></div></div>
         <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg></div><div><div class="acc-k">営業日時</div><div class="acc-v">月曜〜土曜 9:30〜20:10<br>（日曜休館・クラス制のため時間割をご確認ください）</div></div></div>
         <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><div><div class="acc-k">お電話</div><div class="acc-v"><a href="tel:09010796757" class="acc-tel">090-1079-6757</a><br>受付 9:00〜20:00</div></div></div>
-        <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></div><div><div class="acc-k">お車で</div><div class="acc-v">無料駐車場完備<br>牛久市・取手市・つくばみらい市・稲敷市・利根町・河内町など、龍ケ崎市の近隣からもお車でお越しいただけます。</div></div></div>
+        <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></div><div><div class="acc-k">お車で</div><div class="acc-v">無料駐車場あり（1台）<br>場所は<a href="#parking" style="color:var(--green-dark);font-weight:700;text-decoration:underline">下の「駐車場のご案内」</a>をご覧ください。<br>牛久市・取手市・つくばみらい市・稲敷市・利根町・河内町など、龍ケ崎市の近隣からもお車でお越しいただけます。</div></div></div>
         <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-walk"/></svg></div><div><div class="acc-k">電車で</div><div class="acc-v">最寄り駅は関東鉄道竜ヶ崎線「竜ヶ崎駅」です。<br>JR常磐線「龍ケ崎市駅」（旧・佐貫駅）で竜ヶ崎線に乗り換えられます。</div></div></div>
         <div class="acc-row"><div class="acc-ic"><svg class="ico" aria-hidden="true"><use href="#i-stairs"/></svg></div><div><div class="acc-k">建物・階段</div><div class="acc-v">マイホームビル2階です。エレベーターはありません。<br>階段には手すりがあります。</div></div></div>
         <a href="https://share.google/Zv0X3zYFqRsRhe248" target="_blank" rel="noopener" class="gbp-link"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Googleマップでお店を見る・道案内</a>
@@ -1574,6 +1586,47 @@ footer { background: var(--black); color: rgba(255,255,255,.8); padding: 60px 28
           src="https://maps.google.com/maps?q=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E9%BE%8D%E3%82%B1%E5%B4%8E%E5%B8%82%E9%A6%B4%E9%A6%AC%E7%94%BA2867-2&z=16&output=embed"
           width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
+    </div>
+    <div class="park" id="parking">
+      <h3 class="park-title">駐車場のご案内（はじめての方へ）</h3>
+      <p class="park-lead">駐車場はジムのビルの前ではなく、<b>裏の撞舞（つくまい）通り側</b>にあります。1台分です。</p>
+      <div class="park-grid">
+        <svg class="park-map" viewBox="0 0 460 420" role="img" aria-label="駐車場とジムの位置の図。駐車場は撞舞通り沿い、交差点の角の建物のとなり。車を降りたら交差点まで歩き、左に曲がって昭和通り沿いのマイホームビル2階へ。">
+  <rect width="460" height="420" fill="#f3f8f2"/>
+  <rect x="20" y="0" width="60" height="420" fill="#d5d9d5"/>
+  <rect x="80" y="50" width="380" height="50" fill="#d5d9d5"/>
+  <g fill="#fff"><rect x="26" y="108" width="48" height="5"/><rect x="26" y="118" width="48" height="5"/><rect x="26" y="128" width="48" height="5"/><rect x="86" y="56" width="5" height="38"/><rect x="96" y="56" width="5" height="38"/><rect x="106" y="56" width="5" height="38"/></g>
+  <text x="50" y="250" font-size="18" font-weight="700" fill="#555" text-anchor="middle" writing-mode="tb" letter-spacing="4">昭和通り</text>
+  <text x="330" y="93" font-size="17" font-weight="700" fill="#555" text-anchor="middle">撞舞（つくまい）通り</text>
+  <text x="330" y="36" font-size="15" font-weight="700" fill="#bc530e" text-anchor="middle">車はこの道から入ります</text>
+  <path d="M400 63 C 320 63, 248 62, 232 104" fill="none" stroke="#bc530e" stroke-width="4" marker-end="url(#pa)"/>
+  <rect x="92" y="112" width="78" height="58" rx="4" fill="#c4cac4"/>
+  <text x="131" y="146" font-size="15" fill="#444" text-anchor="middle">角の建物</text>
+  <rect x="92" y="180" width="78" height="56" rx="4" fill="#c4cac4"/>
+  <rect x="290" y="112" width="110" height="200" rx="4" fill="#e3e7e3"/>
+  <rect x="180" y="110" width="92" height="94" rx="8" fill="#fff" stroke="#bc530e" stroke-width="4"/>
+  <circle cx="226" cy="146" r="22" fill="#2f7d4f"/>
+  <text x="226" y="156" font-size="28" font-weight="900" fill="#fff" text-anchor="middle">P</text>
+  <text x="226" y="192" font-size="16" font-weight="900" fill="#bc530e" text-anchor="middle">ここ（1台）</text>
+  <rect x="90" y="250" width="120" height="88" rx="6" fill="#fff" stroke="#2f7d4f" stroke-width="4"/>
+  <text x="150" y="282" font-size="16" font-weight="700" fill="#23613c" text-anchor="middle">マイホームビル</text>
+  <text x="150" y="310" font-size="19" font-weight="900" fill="#23613c" text-anchor="middle">2階がジム</text>
+  <rect x="90" y="352" width="170" height="52" rx="4" fill="#c4cac4"/>
+  <text x="175" y="384" font-size="15" fill="#444" text-anchor="middle">ツクイ龍ケ崎</text>
+  <path d="M200 110 V 105 H 85 V 294" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-dasharray="8 6" stroke-linejoin="round"/>
+  <path d="M90 294 l -10 -8 v 16 z" fill="#2f7d4f"/>
+  <g transform="translate(280 362)"><rect width="168" height="34" rx="17" fill="#fff" stroke="#2f7d4f" stroke-width="2"/><path d="M14 17 h 24" stroke="#2f7d4f" stroke-width="4" stroke-dasharray="7 4"/><text x="46" y="23" font-size="15" font-weight="700" fill="#23613c">歩く道（約1分）</text></g>
+  <g transform="translate(428 150)"><circle r="18" fill="#fff" stroke="#c4cac4"/><path d="M0 -12 L6 6 L0 2 L-6 6 Z" fill="#2b2b2b"/><text y="-23" font-size="13" font-weight="700" text-anchor="middle" fill="#2b2b2b">北</text></g>
+  <defs><marker id="pa" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#bc530e"/></marker></defs>
+</svg>
+        <ol class="park-steps">
+          <li><b>撞舞通り</b>から入ります。昭和通りとの交差点の<b>角の建物のすぐとなり</b>が駐車場です。</li>
+          <li>車を降りたら、撞舞通りの歩道を<b>交差点（昭和通り）のほう</b>へ歩きます。</li>
+          <li>角を<b>左</b>に曲がり、昭和通り沿いを少し歩くと左手が<b>マイホームビル</b>です。<b>ツクイ龍ケ崎</b>の手前のビルです。</li>
+          <li>階段で<b>2階</b>へお上がりください（手すりあり）。</li>
+        </ol>
+      </div>
+      <p class="park-note">※図は位置関係をわかりやすくした略図です。迷ったときはお気軽にお電話ください（090-1079-6757）。</p>
     </div>
   </div>
 </section>
